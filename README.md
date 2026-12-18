@@ -155,9 +155,3 @@ The experimental findings demonstrate why dimensionality reduction for supervise
 - Eckart, C., and Young, G. (1936). The Approximation of One Matrix by Another of Lower Rank.
 - Jolliffe, I. T. (2002). Principal Component Analysis. Springer.
 - UCI Machine Learning Repository. Gene Expression Cancer RNA-Seq Dataset.
-
-## Author
-
-Rishbha Singh  
-M.S. in Data Analytics for Science  
-Carnegie Mellon University
