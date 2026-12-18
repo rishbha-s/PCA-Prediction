@@ -156,10 +156,6 @@ The experimental findings demonstrate why dimensionality reduction for supervise
 - Jolliffe, I. T. (2002). Principal Component Analysis. Springer.
 - UCI Machine Learning Repository. Gene Expression Cancer RNA-Seq Dataset.
 
-## AI Assistance
-
-ChatGPT was used to assist with experimental planning, mathematical explanations, code development and debugging, visualization, interpretation, manuscript drafting, and documentation.
-
 ## Author
 
 Rishbha Singh  
